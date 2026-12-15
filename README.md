@@ -126,15 +126,14 @@ vista dejando su alto libre, para que no tape la tarjeta.
 Para recorrer el plan entero sin esperar, use `NEXT_PUBLIC_UNLOCK_DELAY_SECONDS`
 (ver *Variables opcionales*). Nunca en producción.
 
-### El ítem 9 no tiene preguntas de retroalimentación
+### Los 24 ítems tienen preguntas de retroalimentación
 
-Los otros 23 ítems cierran con tres preguntas de SÍ/NO; el ítem 9
-(*"Me comunico apropiadamente con mis compañeros de clase"*) no las trae en el
-documento del programa. No es un error de transcripción: no están escritas. La
-aplicación lo soporta —al terminar el día 2 se marca la recomendación como
-completa y no se abre el modal— y hay una prueba que fija que **solo** el ítem 9
-está en ese caso, para que si algún día se añaden, avise en lugar de pasar en
-silencio.
+Cada recomendación cierra con tres preguntas de SÍ/NO, incluida la del ítem 9
+(*"Me comunico apropiadamente con mis compañeros de clase"*), que estuvo un
+tiempo sin ellas porque faltaban en el documento del programa. Hay una prueba
+que exige las tres preguntas en los 24 ítems, para que ninguno vuelva a
+quedarse corto: sin preguntas, la recomendación se cerraría al terminar el día
+2 sin abrir el modal y sin recoger nada.
 
 ### Sonidos, celebraciones y medalla
 

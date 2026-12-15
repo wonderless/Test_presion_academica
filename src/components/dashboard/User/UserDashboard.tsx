@@ -99,7 +99,7 @@ const UserDashboard = () => {
       </div>
 
       <h1 className="text-center text-2xl font-bold mb-4">
-        Programa de evaluación y orientación de los modos de afrontamiento a la tensión académica
+        Sumaq Mind: Software para medir y desarrollar modos adecuados de afrontamiento a la tensión académica en universitarios peruanos
       </h1>
 
       <div className="mb-4 text-center">

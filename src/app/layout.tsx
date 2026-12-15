@@ -7,7 +7,7 @@ import Redirect from '@/components/auth/Redirect';
 const inter = Inter({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
-  title: 'Test de afrontamiento a la tensión académica',
+  title: 'Sumaq Mind',
   description: 'Evaluación de los modos de afrontamiento a la tensión académica',
 };
 

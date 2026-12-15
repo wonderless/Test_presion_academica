@@ -35,8 +35,8 @@ export default function ConsentPage() {
     <div className="flex flex-col items-center justify-center min-h-screen w-full px-4 py-10">
       <div className="w-full max-w-lg bg-celeste text-mi-color-rgb rounded-2xl shadow-xl p-6 sm:p-8">
         <h1 className="text-xl sm:text-2xl font-bold text-center mb-6">
-          Programa de evaluación y orientación del afrontamiento a la tensión
-          académica
+          Sumaq Mind: Software para medir y desarrollar modos adecuados de
+          afrontamiento a la tensión académica en universitarios peruanos
         </h1>
 
         <h2 className="text-sm font-semibold uppercase tracking-wide mb-2 text-center">
@@ -90,6 +90,11 @@ export default function ConsentPage() {
           {isChecked ? "Continuar" : "Marque la casilla para continuar"}
         </button>
       </div>
+
+      {/* Pie de página con la versión del software, justo debajo de la tarjeta. */}
+      <footer className="mt-6 text-center text-xs sm:text-sm text-white/90">
+        <p>Versión 1.0</p>
+      </footer>
     </div>
   );
 }

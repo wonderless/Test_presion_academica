@@ -10,8 +10,8 @@ export default function HomePage() {
           todo lo ancho en monitores grandes, donde una línea tan larga cuesta
           de leer. */}
       <h1 className="text-xl sm:text-2xl md:text-3xl font-bold text-center mb-8 md:mb-12 text-white max-w-3xl">
-        Programa de evaluación y orientación de los modos de afrontamiento a la
-        tensión académica
+        Sumaq Mind: Software para medir y desarrollar modos adecuados de
+        afrontamiento a la tensión académica en universitarios peruanos
       </h1>
       <div className="bg-celeste p-8 rounded-lg shadow-md w-full max-w-md mb-8">
         <h2 className="text-xl font-bold text-center mb-4">Acceso de Usuarios</h2>

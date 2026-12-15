@@ -911,8 +911,9 @@ export const ResultsDisplay = ({ userId }: Props) => {
             },
           }));
 
-          // Mostrar feedback si existe. El ítem 9 no trae preguntas de
-          // retroalimentación en el programa, así que ahí no se abre el modal.
+          // Abrir la retroalimentación. Los 24 ítems tienen sus tres preguntas
+          // (lo exige una prueba); la comprobación solo evita abrir un modal
+          // vacío si alguna recomendación llegara a quedarse sin ellas.
           if (recommendation.feedbackQuestions?.length) {
             setCurrentFeedbackRec(recommendation);
             setFeedbackAnswers({});
